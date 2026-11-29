@@ -9437,7 +9437,7 @@
       "AP supplied current independent reporting; unsupported desks retain prior verified evidence and are labeled carry-forward."
     ],
     "jsonOutputPath": "data-20261129.json",
-    "publicationStatus": "validated; commit and non-force push pending",
+    "publicationStatus": "published; non-force push succeeded and origin/main verified",
     "rewrittenCards": 12,
     "carriedForwardCards": 100,
     "rendererVerification": {
