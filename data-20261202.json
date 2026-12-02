@@ -9366,13 +9366,15 @@
       "Unsupported desks retain prior verified evidence and are explicitly labeled carry-forward in this manifest."
     ],
     "jsonOutputPath": "data-20261202.json",
-    "publicationStatus": "validated; publication pending commit and push",
+    "publicationStatus": "published; non-force push succeeded and origin/main verified",
     "rewrittenCards": 16,
     "carriedForwardCards": 96,
     "rendererVerification": {
       "status": "static-pass",
       "checks": "Static resolver assertions passed for index.html?date=20261202, previous data-20261129.json, absent next data-20261203.json, valid JSON, and unchanged index.html/template.html."
-    }
+    },
+    "commitSha": "6cf92055bf57dcd4219054ca76bb54b15b8342b8",
+    "pushResult": "success; origin/main verified at 6cf92055bf57dcd4219054ca76bb54b15b8342b8"
   },
   "pulse": {
     "desks": 24,
