@@ -8638,15 +8638,15 @@
       "Unsupported desks retain prior verified evidence and are explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261203.json",
-    "publicationStatus": "ready to publish; handoff and renderer checks passed",
+    "publicationStatus": "published; non-force push succeeded and origin/main verified",
     "rewrittenCards": 16,
     "carriedForwardCards": 96,
     "rendererVerification": {
       "status": "static-pass",
       "checks": "Static resolver assertions passed for index.html?date=20261203, previous data-20261202.json, absent next data-20261204.json, valid JSON, sports rail fields, and unchanged index.html/template.html."
     },
-    "commitSha": null,
-    "pushResult": null
+    "commitSha": "dfd0500dcac039470e1f3f781a7ca5209523ba76",
+    "pushResult": "success; non-force push returned dfd0500dcac039470e1f3f781a7ca5209523ba76 and git ls-remote origin/main verified the same content commit before the manifest follow-up."
   },
   "pulse": {
     "desks": 24,
