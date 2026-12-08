@@ -8253,15 +8253,15 @@
       "Unsupported desks retain prior verified evidence and are explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261208.json",
-    "publicationStatus": "prepared; validation pending",
+    "publicationStatus": "published; non-force push succeeded and origin/main verified",
     "rewrittenCards": 18,
     "carriedForwardCards": 94,
     "rendererVerification": {
-      "status": "pending",
-      "checks": "Pending static resolver assertions for current, previous and absent next editions."
+      "status": "static-pass",
+      "checks": "Static resolver assertions passed for current data-20261208.json, previous data-20261205.json, absent next data-20261209.json, valid JSON, sports rail fields, and unchanged index.html/template.html."
     },
-    "commitSha": null,
-    "pushResult": "pending"
+    "commitSha": "b167ed0def0ea18a009bfb47d89879760c78d153",
+    "pushResult": "success; non-force push returned b167ed0def0ea18a009bfb47d89879760c78d153 and git ls-remote origin/main verified the same SHA."
   },
   "pulse": {
     "desks": 24,
