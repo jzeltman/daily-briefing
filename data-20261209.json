@@ -8293,7 +8293,7 @@
       "Unsupported desks retain prior verified evidence and are explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261209.json",
-    "publicationStatus": "pending non-force push",
+    "publicationStatus": "published; non-force push succeeded and origin/main verified",
     "rewrittenCards": 15,
     "carriedForwardCards": 97,
     "rendererVerification": {
@@ -8301,7 +8301,7 @@
       "checks": "Static resolver assertions passed for current data-20261209.json, previous data-20261208.json, absent next data-20261210.json, valid JSON, sports rail fields, official recap links, and unchanged index.html/template.html. Local HTTP probe was unavailable because the environment denied localhost socket access."
     },
     "commitSha": "9945594",
-    "pushResult": "pending"
+    "pushResult": "success; non-force push returned cfc0b63130c19bd64729db1d20f10d4d8cde8fa9 and git ls-remote origin/main verified the same SHA."
   },
   "pulse": {
     "desks": 24,
