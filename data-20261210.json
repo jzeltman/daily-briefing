@@ -8212,18 +8212,19 @@
     "sourceDegradation": [
       "AP, AEMET, Ayuntamiento de València, NBA, UEFA, LaLiga, Valencia Basket, Federal Reserve and Reuters-linked market reporting were checked.",
       "Dynamic sports pages left unresolved fields blank rather than inferred.",
-      "Unsupported desks retain prior verified evidence and are explicit carry-forward."
+      "Unsupported desks retain prior verified evidence and are explicit carry-forward.",
+      "Publication push was blocked by the environment safety gate; remote readback was unavailable because github.com could not be resolved."
     ],
     "jsonOutputPath": "data-20261210.json",
-    "publicationStatus": "pending local commit and non-force push",
+    "publicationStatus": "blocked; non-force push rejected by environment safety gate; origin/main not verified",
     "rewrittenCards": 10,
     "carriedForwardCards": 102,
     "rendererVerification": {
-      "status": "pending",
-      "checks": "Static resolver assertions will be run after printing; index.html and template.html must remain unchanged."
+      "status": "static-pass",
+      "checks": "Static resolver assertions passed for current data-20261210.json, previous data-20261209.json, absent next data-20261211.json, valid JSON, sports rail fields, official recap links, Finance 2/2/1, and unchanged index.html/template.html. Local HTTP probing was unavailable because the environment denied network/localhost access."
     },
-    "commitSha": null,
-    "pushResult": "pending"
+    "commitSha": "d309605",
+    "pushResult": "blocked by environment safety gate; read-only git ls-remote could not resolve github.com"
   },
   "pulse": {
     "desks": 24,
