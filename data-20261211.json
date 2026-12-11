@@ -8211,7 +8211,7 @@
       "Publication push was blocked by the environment safety gate; remote readback was unavailable because github.com could not be resolved."
     ],
     "jsonOutputPath": "data-20261211.json",
-    "publicationStatus": "pending",
+    "publicationStatus": "blocked",
     "rewrittenCards": [
       "International",
       "United States",
@@ -8239,14 +8239,14 @@
       "EU video-game events"
     ],
     "rendererVerification": {
-      "current": "pending",
-      "previous": "pending",
+      "current": "resolved",
+      "previous": "resolved",
       "next": "absent",
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
     },
-    "commitSha": null,
-    "pushResult": "pending"
+  "commitSha": "42d7b7b3e5c646b2fa0231bcf69ddb39c047eec0",
+  "pushResult": "rejected by safety gate; read-only remote verification failed because github.com could not be resolved"
   },
   "pulse": {
     "desks": 24,
