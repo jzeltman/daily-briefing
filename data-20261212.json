@@ -8509,7 +8509,9 @@
       "finance": "complete",
       "pulse": "complete"
     },
-    "blockedCategories": [],
+    "blockedCategories": [
+      "Publication push was blocked because github.com could not be resolved and the safety gate rejected an external retry."
+    ],
     "uncertainCategories": [
       "Market moves are as-of snapshots and driver weights are not settled.",
       "Dynamic sports results remain blank until official pages resolve them.",
@@ -8526,7 +8528,7 @@
       "Unsupported desks retain prior verified evidence and are explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261212.json",
-    "publicationStatus": "pending",
+    "publicationStatus": "blocked",
     "rewrittenCards": [
       "International",
       "Ohio",
@@ -8556,14 +8558,14 @@
       "Spanish basketball"
     ],
     "rendererVerification": {
-      "current": "pending",
-      "previous": "pending",
+      "current": "resolved",
+      "previous": "resolved",
       "next": "absent",
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
     },
-    "commitSha": null,
-    "pushResult": "pending"
+    "commitSha": "153ef4cf47c7d5b9267c419cc77ed56a06be5714",
+    "pushResult": "failed: git push origin main could not resolve github.com; escalated retry was rejected by the safety gate"
   },
   "pulse": {
     "desks": 24,
