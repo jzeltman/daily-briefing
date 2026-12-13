@@ -8990,7 +8990,7 @@
       "Older desks without a newer evidence-clearing development remain explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261213.json",
-    "publicationStatus": "pending",
+    "publicationStatus": "blocked",
     "rewrittenCards": [
       "International",
       "United States",
@@ -9020,14 +9020,14 @@
       "Finance"
     ],
     "rendererVerification": {
-      "current": "pending",
+      "current": "resolved",
       "previous": "resolved",
       "next": "absent",
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
     },
-    "commitSha": null,
-    "pushResult": "pending"
+    "commitSha": "54b0f94",
+    "pushResult": "blocked by repository safety gate: explicit authorization required for push to shared default main; read-only git ls-remote failed because github.com could not be resolved"
   },
   "pulse": {
     "desks": 24,
