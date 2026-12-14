@@ -9127,7 +9127,9 @@
       "finance": "complete",
       "pulse": "complete"
     },
-    "blockedCategories": [],
+    "blockedCategories": [
+      "Non-force push was blocked: github.com could not be resolved, and the escalated retry was rejected by the repository safety gate for the unverified external main remote."
+    ],
     "uncertainCategories": [
       "The G20 outcome and bilateral commitments are not yet known.",
       "Market moves are as-of snapshots and driver weights are not settled.",
@@ -9145,7 +9147,7 @@
       "No rumor-watch card met the evidence bar."
     ],
     "jsonOutputPath": "data-20261214.json",
-    "publicationStatus": "pending publication",
+    "publicationStatus": "blocked",
     "rewrittenCards": [
       "International",
       "United States",
@@ -9181,7 +9183,8 @@
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
     },
-    "pushResult": "pending"
+    "commitSha": "1801a6d",
+    "pushResult": "blocked: git push and git ls-remote could not resolve github.com; escalated retry rejected by safety gate"
   },
   "pulse": {
     "desks": 24,
