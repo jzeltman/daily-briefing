@@ -8393,7 +8393,7 @@
       "Older desks without a new evidence-clearing development remain explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261215.json",
-    "publicationStatus": "pending commit and push",
+    "publicationStatus": "blocked",
     "rewrittenCards": [
       "International",
       "Ohio",
@@ -8428,7 +8428,9 @@
       "next": "absent",
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
-    }
+    },
+    "commitSha": "5edc208",
+    "pushResult": "blocked: non-force push could not resolve github.com; escalated retry rejected by repository safety gate for unverified external main remote"
   },
   "pulse": {
     "desks": 24,
