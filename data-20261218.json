@@ -8414,7 +8414,7 @@
       "Older desks without a new evidence-clearing development remain explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261218.json",
-    "publicationStatus": "ready-to-publish",
+    "publicationStatus": "blocked",
     "rewrittenCards": [
       "International",
       "European Union",
@@ -8447,8 +8447,8 @@
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
     },
-    "commitSha": null,
-    "pushResult": "pending"
+    "commitSha": "7b9beb6",
+    "pushResult": "blocked: non-force push could not resolve github.com; escalated retry rejected by repository safety gate"
   },
   "pulse": {
     "desks": 24,
