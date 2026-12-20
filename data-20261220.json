@@ -8167,7 +8167,7 @@
       "Older desks without a new evidence-clearing development remain explicit carry-forward."
     ],
     "jsonOutputPath": "data-20261220.json",
-    "publicationStatus": "pending",
+    "publicationStatus": "published",
     "rewrittenCards": [
       "International",
       "Valencia",
@@ -8203,8 +8203,8 @@
       "indexHtmlUnchanged": true,
       "templateHtmlUnchanged": true
     },
-    "commitSha": null,
-    "pushResult": null
+    "commitSha": "84dc2f3b8e6a33655f349f4a9a911ce09cacefd9",
+    "pushResult": "non-force push succeeded; origin/main verified at 84dc2f3b8e6a33655f349f4a9a911ce09cacefd9"
   },
   "pulse": {
     "desks": 24,
